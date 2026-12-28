@@ -114,6 +114,9 @@ footer code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px
    note: shown instead of a description for entries in the archive section        */
 const OWNER = "aps-source";
 const DASHBOARDS = [
+  { kind: "live", repo: "orb30-live", page: "", name: "ORB30 Range Filter",
+    note: "NIFTY + SENSEX 30-min opening-range breakout, 1 lot ATM options, REAL orders from 2026-12-29. CPR bias + SENSEX gap rule, stop to range mid, 2R, 15:15 exit. Algo runs 08:59-15:40 only; dashboard refreshes every minute.",
+    links: [["Signal history", "signals.html"], ["Backtest", "backtest.html"]] },
   { kind: "off", repo: "tv-composite-v7-dashboard", page: "", name: "TV Composite v7",
     note: "NIFTY + SENSEX ITM options from the TradingView composite - pre-checked, automatic ordering. On hold since 2026-11-26 (project folder moved to Hold On, scanner/quotes tasks disabled) -- not retired, to be resumed later.",
     links: [["Cockpit", "cockpit.html"], ["Trades", "trades.html"], ["F&O universe backtest", "universe.html"]] },
